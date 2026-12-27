@@ -1,0 +1,20 @@
+{
+  "name": "opencode-session-temp-dir",
+  "version": "1.0.0",
+  "packageManager": "bun@1.5.0",
+  "type": "module",
+  "scripts": {
+    "test": "bun test"
+  },
+  "exports": {
+    ".": "./index.ts"
+  },
+  "files": [
+    "index.ts",
+    "instruction.ts",
+    "README.md"
+  ],
+  "dependencies": {
+    "@opencode/plugin": "latest"
+  }
+}
